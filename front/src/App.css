@@ -1,0 +1,165 @@
+/* front/src/App.css */
+/* 1. Reset Básico e Fonte */
+body {
+    margin: 0;
+    padding: 0;
+    background-color: #ecf0f1; /* Cinza claro */
+    font-family: 'Arial', sans-serif;
+}
+/* Container Principal */
+.container {
+    max-width: 800px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+/* Título */
+.main-title {
+    text-align: center;
+    color: #0077b6;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 3px solid #0077b6;
+}
+/* 2. Seção de Formulário */
+.form-section {
+    margin-bottom: 40px;
+    border: 1px solid #ddd;
+    padding: 25px;
+    border-radius: 8px;
+    background-color: #fcfcfc;
+}
+.form-grid {
+    display: grid;
+    gap: 15px;
+}
+.form-input {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    transition: border-color 0.3s;
+}
+.form-input:focus {
+    border-color: #0077b6;
+    outline: none;
+}
+.submit-button {
+    padding: 12px;
+    background-color: #0077b6;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+}
+.submit-button:hover {
+    background-color: #005f91;
+}
+/* 3. Seção de Lista */
+.list-section h2 {
+    border-bottom: 2px solid #ddd;
+    padding-bottom: 10px;
+    margin-bottom: 20px;
+}
+.item-list {
+    list-style: none;
+    padding: 0;
+}
+.item-card {
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border: 1px solid #e0e0e0;
+    padding: 15px;
+    border-radius: 8px;
+    background-color: #ffffff;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s;
+    
+}
+
+.item-card:hover {
+    transform: translateY(-2px);
+}
+
+.item-details strong {
+    font-size: 1.2em;
+    color: #333;
+    
+}
+
+.item-details p {
+    margin: 3px 0;
+    font-size: 0.9em;
+    color: #555;
+    display: flex;
+}
+
+/* 4. Botões de Ação */
+.action-buttons {
+    display: flex;
+    gap: 10px;
+}
+
+.edit-button {
+    background-color: #f39c12; 
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.edit-button:hover {
+    background-color: #e67e22;
+}
+
+.delete-button {
+    background-color: #e74c3c; 
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: background-color 0.2s;
+}
+
+.delete-button:hover {
+    background-color: #c0392b;
+}
+
+/* Mensagens */
+.loading-message {
+    text-align: center;
+    color: #3498db;
+    font-size: 1.1em;
+}
+
+.error-message {
+    color: red;
+    text-align: center;
+    font-weight: bold;
+}
+/* No final do App.css */
+.item-card:hover {
+  background-color: #f7f9fa;
+  transform: translateY(-2px);
+  transition: 0.2s;
+}
+
+.item-img {
+  width: 150px;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 7px;
+  margin-right: 15px;
+}
